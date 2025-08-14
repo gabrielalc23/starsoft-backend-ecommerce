@@ -159,6 +159,12 @@ Próximos passos potenciais:
 
 Como desenvolvedor júnior, apresento esta API como uma demonstração prática de minhas habilidades. O projeto foi desenvolvido com foco em boas práticas, como modularidade, segurança e performance, inspirado em soluções comprovadas como o modern-ecommerce.
 
-Peço desculpas pela implementação não ter sido tão refinada quanto eu desejava. e não estar completo, Devido ao meu emprego em período integral, que demanda uma grande carga horária do meu dia, não pude dedicar o tempo adicional necessário para polir aspectos como testes, otimizações avançadas no Kafka ou uma documentação ainda mais detalhada. No entanto, estou confiante em minha capacidade de entregar soluções de alta qualidade, inovadoras e eficientes em um ambiente profissional dedicado. Gostaria de uma oportunidade para demonstrar isso na Starsoft, contribuindo com projetos mais complexos e colaborando com a equipe para alcançar resultados excepcionais. Estou à disposição para discutir detalhes ou realizar ajustes conforme necessário.# starsoft-backend-ecommerce
+Peço desculpas por a implementação não estar tão refinada ou completa quanto eu gostaria. Devido à minha rotina com emprego em período integral, atendimento a clientes e faculdade — que demandam grande parte do meu tempo — não consegui dedicar as horas adicionais necessárias para aprofundar pontos como testes, otimizações avançadas no Kafka e uma documentação mais detalhada.
+
+Ainda assim, tenho plena confiança na minha capacidade de entregar soluções de alta qualidade, inovadoras e eficientes em um ambiente profissional dedicado. Gostaria de ter a oportunidade de demonstrar isso na Starsoft, contribuindo com projetos mais complexos e colaborando com a equipe para alcançar resultados excepcionais.
+
+Permaneço à disposição para discutir melhorias ou realizar ajustes conforme necessário.
+
+# starsoft-backend-ecommerce
 # starsoft-backend-ecommerce
 # starsoft-backend-ecommerce
